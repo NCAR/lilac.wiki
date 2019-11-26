@@ -1,1 +1,1 @@
-Here is an example code showing use of plain ESMF to couple two components: sourceforge.net/p/esmf/external_demos/ci/master/tree/ESMF_CoupledFlow
+Here is an example code showing use of plain ESMF to couple two components: https://sourceforge.net/p/esmf/external_demos/ci/master/tree/ESMF_CoupledFlow/
